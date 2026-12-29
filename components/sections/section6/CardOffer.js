@@ -1,15 +1,18 @@
 import { Box, Flex, Heading, Stack, Text } from '@chakra-ui/layout';
 import HouseDogIcon from '@icons/HouseDogIcon';
-import bgImage from '../../../resources/images/image-background.jpg';
+import bgImage from '../../../resources/images/image-background.webp';
 import React from 'react';
+import useNearViewport from "../../useNearViewport";
 
 function CardOffer({ data }) {
+    const [bgRef, isNear] = useNearViewport();
     return (
         <Flex
             bgPosition="bottom"
             px="44px"
             direction="column"
-            backgroundImage={`url(${bgImage.src})`}
+            ref={bgRef}
+            backgroundImage={isNear ? `url(${bgImage.src})` : undefined}
             color="white"
             py="52px"
             borderRadius="30px"

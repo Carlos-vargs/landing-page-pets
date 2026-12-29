@@ -1,6 +1,6 @@
 import React from 'react';
 import { Box, Flex, Heading, Stack } from '@chakra-ui/layout';
-import logo from '../../resources/images/kasam-house-logo-v.png'
+import logo from '../../resources/images/kasam-house-logo-v.webp'
 import { Image } from '@chakra-ui/image';
 import Facebook from '@components/social_networks/Facebook';
 import Instagram from '@components/social_networks/Instagram';
@@ -89,7 +89,7 @@ function Footer() {
             paddingBlockEnd="26px"
         >
             <Stack w="196px" >
-                <Image src={logo.src} />
+                <Image loading="lazy" htmlWidth="300" htmlHeight="144" src={logo.src} />
                 <ContainerSocialNetworks data={socialNetworks} mtSize={'29px !important'} gap={'14px'} />
             </Stack>
             <Stack gridGap="2px" >

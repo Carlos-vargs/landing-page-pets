@@ -4,7 +4,7 @@ import { Box, Center, Flex, Stack, Text } from '@chakra-ui/layout';
 import MenuIcon from '@icons/MenuIcon';
 import XIcon from '@icons/XIcon';
 import NavHeader from '@components/NavHeader';
-import logo from '../../resources/images/kasam-house-logo-w.png'
+import logo from '../../resources/images/kasam-house-logo-w.webp'
 import ContainerSocialNetworks from '@components/social_networks/ContainerSocialNetworks';
 import Facebook from '@components/social_networks/Facebook';
 import Instagram from '@components/social_networks/Instagram';

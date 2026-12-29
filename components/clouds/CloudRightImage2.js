@@ -1,8 +1,11 @@
 import React from 'react';
+import useNearViewport from "../useNearViewport";
 
 function CloudLeftImage2({ url, x, y, sizeW, sizeH, id, fill }) {
+    const [bgRef, isNear] = useNearViewport();
     return (
         <svg
+            ref={bgRef}
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 905 765"
         >
@@ -12,7 +15,7 @@ function CloudLeftImage2({ url, x, y, sizeW, sizeH, id, fill }) {
                     ? ''
                     : <defs>
                         <pattern id={id} patternUnits="userSpaceOnUse" width="100%" height="100%">
-                            <image href={url} x={x} y={y} width={sizeW} height={sizeH} />
+                            <image href={isNear ? url : undefined} x={x} y={y} width={sizeW} height={sizeH} />
                         </pattern>
                     </defs>
             }

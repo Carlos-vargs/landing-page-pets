@@ -2,7 +2,7 @@ import React from 'react';
 import { Flex } from '@chakra-ui/layout';
 import CloudLeftImage1 from '@components/clouds/CloudLeftImage1';
 import ReviewContainer from './ReviewContainer';
-import lexi from '../../../resources/images/lexi-dog.jpg';
+import lexi from '../../../resources/images/lexi-dog.webp';
 
 function Section5() {
     return (

@@ -2,9 +2,9 @@ import React from 'react';
 import { Image } from '@chakra-ui/image';
 import { Flex } from '@chakra-ui/layout';
 import CloudLeftImage1 from '@components/clouds/CloudLeftImage1';
-import branch from '../../../resources/images/branch.png'
-import foodForDog from '../../../resources/images/dog-food.png'
-import ballForDog from '../../../resources/images/orange-ball.png'
+import branch from '../../../resources/images/branch.webp'
+import foodForDog from '../../../resources/images/dog-food.webp'
+import ballForDog from '../../../resources/images/orange-ball.webp'
 
 function ContainerImages() {
     return (
@@ -21,7 +21,7 @@ function ContainerImages() {
                 sizeW={'180%'}
                 sizeH={'180%'}
             />
-            <Image
+            <Image loading="lazy"
                 animation='move 15s infinite linear'
                 position="absolute"
                 objectFit="cover"
@@ -30,7 +30,7 @@ function ContainerImages() {
                 w={['200px', '200px', '300px', '400px', '40%']}
                 src={branch.src}
             />
-            <Image
+            <Image loading="lazy"
                 animation='move 10s infinite linear'
                 position="absolute"
                 objectFit="cover"
@@ -39,7 +39,7 @@ function ContainerImages() {
                 bottom={['40%', '40%', '40%', '30%', '30%']}
                 src={foodForDog.src}
             />
-            <Image
+            <Image loading="lazy"
                 animation='rotate 10s infinite linear'
                 position="absolute"
                 objectFit="cover"

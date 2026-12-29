@@ -2,13 +2,13 @@ import React from 'react';
 import { Box, Flex, Heading, Text } from '@chakra-ui/layout';
 import CloudRightImage2 from '@components/clouds/CloudRightImage2'
 import BoneIcon from '@icons/BoneIcon';
-import bgImage from '../../../resources/images/image-background-h.jpg'
+import bgImage from '../../../resources/images/image-background-h.webp'
 import PhoneIcon from '@icons/PhoneIcon';
 import AlarmClockIcon from '@icons/AlarmClockIcon';
 import BallIcon from '@icons/BallIcon';
 import { nanoid } from 'nanoid';
 import Card from './Card';
-import bgImg from '../../../resources/images/checkInTime-bgImage.png';
+import bgImg from '../../../resources/images/checkInTime-bgImage.webp';
 
 function Section7() {
 

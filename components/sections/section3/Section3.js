@@ -6,7 +6,7 @@ import ContainerButtons from './ContainerButtons';
 import { Flex, Heading, Text } from '@chakra-ui/layout';
 import ContainerIconServices from './ContainerIconServies';
 import CloudRightImage4 from '@components/clouds/CloudRightImage4';
-import dogImage from '../../../resources/images/dog-swimming.jpg'
+import dogImage from '../../../resources/images/dog-swimming.webp'
 import { nanoid } from 'nanoid';
 
 function Section3() {
