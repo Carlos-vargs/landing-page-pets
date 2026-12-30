@@ -21,7 +21,7 @@ function ReviewContainer() {
                 <Box
                     position="absolute"
                     w={['40px', '40px', '60px', '70px', '70px']}
-                    color="#ed6436"
+                    color="#B8430F"
                     left="0"
                     top={['-50px', '-50px', '-50px', '-90px', '-90px']}
                 >
@@ -36,7 +36,7 @@ function ReviewContainer() {
                 direction="column"
                 fontWeight="700"
             >
-                <Text color="#ed6436" textTransform="uppercase" >jane cole</Text>
+                <Text color="#B8430F" textTransform="uppercase" >jane cole</Text>
                 <Text >Owner</Text>
             </Flex>
         </Center>

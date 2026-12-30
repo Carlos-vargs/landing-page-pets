@@ -14,7 +14,7 @@ function Card() {
             px={['34px', '34px', '34px', '58px', '58px']}
             py="66px"
         >
-            <Text textTransform="uppercase" color="#ED6436" fontWeight="700">
+            <Text textTransform="uppercase" color="#B8430F" fontWeight="700">
                 planning a vacation?
             </Text>
             <Heading fontWeight="700" fontSize={['28px', '28px', '34', '40px', '40px']} my="30px" whiteSpace="pre-wrap" >
@@ -26,7 +26,7 @@ function Card() {
                     <Text as="span" fontSize="14px" textTransform="uppercase" >
                         your pet
                     </Text>
-                    <Select borderRadius="50px" h="52px" placeholder="Select..." _focus={{
+                    <Select aria-label="Your pet" borderRadius="50px" h="52px" placeholder="Select..." _focus={{
 
                         borderColor: '#ED6436',
                         boxShadow: `0 0 0 1px #ED6436`,
@@ -40,7 +40,7 @@ function Card() {
                     <Text as="span" fontSize="14px" textTransform="uppercase" >
                         service
                     </Text>
-                    <Select borderRadius="50px" h="52px" placeholder="Select..." _focus={{
+                    <Select aria-label="Service" borderRadius="50px" h="52px" placeholder="Select..." _focus={{
 
                         borderColor: '#ED6436',
                         boxShadow: `0 0 0 1px #ED6436`,
@@ -56,11 +56,11 @@ function Card() {
                 <SliderTrack bg="#ED6436" h="10px" borderRadius="10px">
                     <SliderFilledTrack bg="#ED6436" />
                 </SliderTrack>
-                <SliderThumb boxSize={9} color="white" bgColor="#82C55B" >
+                <SliderThumb aria-label="Number of days" boxSize={9} color="white" bgColor="#82C55B" >
                     {days}
                 </SliderThumb>
             </Slider>
-            <Text as="span" mt="30px" fontWeight="700" textTransform="uppercase" color="#ED6436" >total</Text>
+            <Text as="span" mt="30px" fontWeight="700" textTransform="uppercase" color="#B8430F" >total</Text>
             <Heading mt="10px" fontWeight="700" fontSize={['34px', '34px', '48px', '48px', '48px']} >
                 $ {
                     count === 1000

@@ -22,7 +22,7 @@ function ContainerIconServices({ data }) {
                     <Flex w="50px" h="50px" alignItems="center"  >
                         {e.icon}
                     </Flex>
-                    <Text as="h6" >
+                    <Text as="p" >
                         {e.title}
                     </Text>
                 </Flex>)

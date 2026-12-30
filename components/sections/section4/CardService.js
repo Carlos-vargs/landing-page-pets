@@ -19,7 +19,7 @@ function CardService({ data }) {
                 {data.icon}
             </Flex>
             <Flex direction="column" gridGap="16px" >
-                <Text as="h5" fontSize="26px" fontWeight="700" textTransform="capitalize" >
+                <Text as="h3" fontSize="26px" fontWeight="700" textTransform="capitalize" >
                     {data.title}
                 </Text>
                 <Text lineHeight="1.6" fontSize="18px" >
@@ -31,7 +31,7 @@ function CardService({ data }) {
                 transition="color .3s ease"
                 textTransform="uppercase"
                 fontWeight="700"
-                color="#EF6436"
+                color="#B8430F"
                 cursor="pointer"
                 gridGap="14px"
                 userSelect="none"

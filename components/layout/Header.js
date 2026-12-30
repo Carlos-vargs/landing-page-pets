@@ -54,7 +54,7 @@ function Header() {
 			zIndex="24"
 		>
 			<Center>
-				<Image width="full" h="44px" src={logo.src} alt={'logo'} />
+				<Image width="full" h="44px" src={logo.src} alt="Kasam's House logo" />
 			</Center>
 			<ContainerNavHeaderResponsive data={nav} phoneNumber={phoneNumber} />
 			<ContainerNavHeader data={nav} phoneNumber={phoneNumber} />

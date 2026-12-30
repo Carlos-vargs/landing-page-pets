@@ -31,7 +31,7 @@ export default function ContainerSocialNetworks({ data, mtSize, gap, revert }) {
                             href={e.url}
                             display="flex"
                             isExternal
-                            title={e.socialNetwork}
+                            title={e.socialNetwork} aria-label={e.socialNetwork}
                             _hover={{
                                 color: colorDefaultHover,
                                 boxShadow: shadowLight,

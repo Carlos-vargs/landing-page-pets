@@ -46,6 +46,7 @@ function ContainerNavHeaderResponsive({ data }) {
         {
             id: nanoid(),
             socialNetwork: 'Facebook',
+            url: 'https://www.facebook.com/nccarlosvargas',
             iconSvg: <Facebook />,
             pl: '6px'
         },
@@ -78,7 +79,7 @@ function ContainerNavHeaderResponsive({ data }) {
             alignSelf="center"
 
         >
-            <Box onClick={handleClick} cursor="pointer" h="40px" w="40px" _hover={{
+            <Box as="button" type="button" aria-label="Open menu" onClick={handleClick} cursor="pointer" h="40px" w="40px" _hover={{
                 color: '#ED6436',
             }}>
                 <MenuIcon />
@@ -107,7 +108,7 @@ function ContainerNavHeaderResponsive({ data }) {
                         <XIcon />
                     </Box>
 
-                    <Image
+                    <Image alt="Kasam's House logo"
                         src={logo.src}
                         w="196px"
                     />

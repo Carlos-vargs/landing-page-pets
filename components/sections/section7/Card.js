@@ -12,7 +12,7 @@ function Card({ data }) {
                 {data.icon}
             </Box>
             <Flex direction="column" gridGap="12px">
-                <Heading textTransform="uppercase" fontSize="18px" color="#ED6436" >
+                <Heading textTransform="uppercase" fontSize="18px" color="#B8430F" >
                     {data.title}
                 </Heading>
                 <Text whiteSpace="pre-wrap" px={['44px', '44px', '44px', '0px', '0px',]} >

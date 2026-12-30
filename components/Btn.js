@@ -2,6 +2,7 @@ import React, { Fragment } from 'react';
 import { Flex, Button } from "@chakra-ui/react";
 
 export default function Btn({
+    ariaLabel,
     p,
     fw,
     py,
@@ -30,7 +31,7 @@ export default function Btn({
 
     return (
         <Fragment>
-            <Button
+            <Button aria-label={ariaLabel}
                 p={p}
                 py={py}
                 textTransform={txt}

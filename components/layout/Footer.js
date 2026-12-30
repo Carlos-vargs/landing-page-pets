@@ -49,6 +49,7 @@ function Footer() {
         {
             id: nanoid(),
             socialNetwork: 'Facebook',
+            url: 'https://www.facebook.com/nccarlosvargas',
             iconSvg: <Facebook />,
             pl: '6px'
         },
@@ -88,7 +89,7 @@ function Footer() {
             paddingBlockEnd="26px"
         >
             <Stack w="196px" >
-                <Image loading="lazy" htmlWidth="300" htmlHeight="144" src={logo.src} />
+                <Image alt="Kasam's House logo" loading="lazy" htmlWidth="300" htmlHeight="144" src={logo.src} />
                 <ContainerSocialNetworks data={socialNetworks} mtSize={'29px !important'} gap={'14px'} />
             </Stack>
             <Stack gridGap="2px" >

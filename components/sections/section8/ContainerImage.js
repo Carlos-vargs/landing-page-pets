@@ -29,7 +29,7 @@ function ContainerImage() {
 
                 </Box>
             </Box>
-            <Image loading="lazy"
+            <Image alt="" loading="lazy"
                 animation='rotate 10s infinite linear'
                 position="absolute"
                 objectFit="cover"

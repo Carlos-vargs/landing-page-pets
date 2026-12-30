@@ -9,7 +9,7 @@ function Onsale({ width, height, top, right, fontSize }) {
             color="white"
             borderRadius="full"
             w={width} h={height}
-            bgColor="#82c55b"
+            bgColor="#3F7D20"
             position="absolute"
             top={top}
             right={right}

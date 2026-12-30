@@ -20,7 +20,7 @@ function ContainerImages() {
                 sizeW={'180%'}
                 sizeH={'180%'}
             />
-            <Image loading="lazy"
+            <Image alt="" loading="lazy"
                 animation='move 15s infinite linear'
                 position="absolute"
                 objectFit="cover"
@@ -29,7 +29,7 @@ function ContainerImages() {
                 w={['200px', '200px', '300px', '400px', '40%']}
                 src={branch.src}
             />
-            <Image loading="lazy"
+            <Image alt="" loading="lazy"
                 animation='move 10s infinite linear'
                 position="absolute"
                 objectFit="cover"
@@ -38,7 +38,7 @@ function ContainerImages() {
                 bottom={['40%', '40%', '40%', '30%', '30%']}
                 src={foodForDog.src}
             />
-            <Image loading="lazy"
+            <Image alt="" loading="lazy"
                 animation='rotate 10s infinite linear'
                 position="absolute"
                 objectFit="cover"

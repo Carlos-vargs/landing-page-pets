@@ -22,7 +22,7 @@ function CardService({ data }) {
 
         >
             <Stack mb="24px" >
-                <Text as="span" color="#ED6436" textTransform="uppercase" fontWeight="700" >pet care</Text>
+                <Text as="span" color="#B8430F" textTransform="uppercase" fontWeight="700" >pet care</Text>
                 <Heading fontWeight="700" fontSize="38px" >
                     {
                         data.time !== 1

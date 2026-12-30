@@ -115,7 +115,7 @@ function Section6() {
                 gridGap="32px"
                 alignItems={['center', 'center', 'center', 'flex-start', 'flex-start']}
             >
-                <Text textTransform="uppercase" fontSize="14px" fontWeight="700" color="#ED6436" >
+                <Text textTransform="uppercase" fontSize="14px" fontWeight="700" color="#B8430F" >
                     bring your pet
                 </Text>
                 <Heading fontSize="40px" textTransform="capitalize" fontWeight="700" >

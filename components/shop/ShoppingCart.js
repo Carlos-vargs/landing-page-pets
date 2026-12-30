@@ -54,7 +54,7 @@ function ShoppingCart({ isOpen, handleClick, data, setData, oldStateData }) {
                             filteredItems.map((e, i) => <Flex key={nanoid()} justifyContent="space-between" alignItems="center" >
                                 <Flex gridGap="26px" alignItems="center" >
                                     <Flex position="relative">
-                                        <Image loading="lazy" src={e.product.image} w="100px" h="100px" border="1px solid #0000001a" borderRadius="12px" />
+                                        <Image alt={e.product.name} loading="lazy" src={e.product.image} w="100px" h="100px" border="1px solid #0000001a" borderRadius="12px" />
                                         {
                                             e.product.offer.available
                                                 ? <Onsale width={'30px'} height={'30px'} top={'-12px'} right={'-9px'} fontSize="11px" />
@@ -62,7 +62,7 @@ function ShoppingCart({ isOpen, handleClick, data, setData, oldStateData }) {
                                         }
                                     </Flex>
                                     <Stack>
-                                        <Heading as="h6" fontSize="16px" textTransform="capitalize" >{e.product.name}</Heading>
+                                        <Heading as="h3" fontSize="16px" textTransform="capitalize" >{e.product.name}</Heading>
                                         <Text fontSize="14px" >{e.count} x ${e.product.offer.available ? e.product.offer.price : e.product.price}</Text>
                                     </Stack>
                                 </Flex>

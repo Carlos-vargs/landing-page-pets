@@ -39,16 +39,16 @@ function Card({ data, setData, oldStateData }) {
             _hover={{ boxShadow: "lg" }}
             textAlign="center"
         >
-            <Image loading="lazy" src={data.image} w="full" h="270px" />
+            <Image alt={data.name} loading="lazy" src={data.image} w="full" h="270px" />
             <Flex direction="column" alignItems="center" >
-                <Text as="span" fontSize="12px" textTransform="uppercase" color={colorBase} fontWeight="700" mb="8px" >{data.categorie}</Text>
+                <Text as="span" fontSize="12px" textTransform="uppercase" color="#B8430F" fontWeight="700" mb="8px" >{data.categorie}</Text>
                 <Heading fontWeight="700" fontSize="24px" _hover={{ color: colorBase }} textTransform="capitalize" >{data.name}</Heading>
                 <Rate data={data.rate} />
                 <Stack mt="6px" fontWeight="700" mb="16px" >
                     {
                         data.offer.available
                             ? <Flex gridGap="8px" alignItems="flex-end" >
-                                <Text color="gray" textDecoration="line-through" fontWeight="400" fontSize="14px" >${data.price}</Text>
+                                <Text color="#6B6B6B" textDecoration="line-through" fontWeight="400" fontSize="14px" >${data.price}</Text>
                                 <Text>${data.offer.price}</Text>
                             </Flex>
                             : <Text>${data.price}</Text>

@@ -1,3 +1,4 @@
+import Head from "next/head";
 import React, { useState } from 'react';
 import { Box, Flex, Text, Select } from "@chakra-ui/react";
 import Card from '@components/shop/Card';
@@ -35,6 +36,13 @@ export default function Shop() {
     const filteredData = petFood.filter(e => data.sortingData !== "" ? e.categorie === data.sortingData : e);
 
     return (
+        <>
+        <Head>
+                <title>Pet food shop | Kasam&apos;s House</title>
+                <meta name="description" content="Shop dog and cat food and treats at Kasam's House. Filter by category and add products to your cart." />
+                <meta property="og:title" content="Pet food shop | Kasam's House" />
+                <meta property="og:description" content="Shop dog and cat food and treats at Kasam's House. Filter by category and add products to your cart." />
+            </Head>
         <Flex
             py="100px"
             justifyContent="center"
@@ -51,7 +59,7 @@ export default function Shop() {
                 w="full"
             >
                 <Box w={['200px', '200px', '300px', '300px', '300px']} >
-                    <Select
+                    <Select aria-label="Filter by category"
                         onChange={handleChange}
                         textTransform="capitalize"
                         borderRadius="50px" h="52px"
@@ -69,6 +77,7 @@ export default function Shop() {
                 </Box>
                 <Flex justifyContent="center" alignItems="center" position="relative" onClick={handleClick} >
                     <Btn
+                        ariaLabel="Open shopping cart"
                         p={'12px'}
                         title={<ShoppingCarIcon />}
                         change={true}
@@ -106,5 +115,6 @@ export default function Shop() {
                 }
             </Flex>
         </Flex>
+        </>
     );
 }

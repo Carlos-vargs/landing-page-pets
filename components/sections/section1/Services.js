@@ -16,7 +16,7 @@ function Services({ data }) {
             {data.icon}
             <Divider display={['none', 'none', 'none', 'flex', 'flex']} borderColor="black" mx="28px" orientation='vertical' />
             <Flex direction="column" gridGap="12px" >
-                <Text as="h4" fontWeight="800" fontSize="22px" color="inherit" >
+                <Text as="h2" fontWeight="800" fontSize="22px" color="inherit" >
                     {data.title}
                 </Text>
                 <Text whiteSpace="pre-wrap" color="black" >
