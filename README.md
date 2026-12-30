@@ -1,6 +1,6 @@
 # Kasam's House — Pet Care Landing Page
 
-Responsive landing page for a pet boarding business, with a small pet food shop (filtering, sorting and shopping cart) backed by a Next.js API route.
+Responsive landing page for a pet boarding business, with a small pet food shop (filtering, sorting and shopping cart) built with static product data.
 
 ## Screenshots
 
@@ -26,7 +26,7 @@ Responsive landing page for a pet boarding business, with a small pet food shop 
 - Hero, activities, services, testimonial, pricing and check-in sections
 - Booking quote form with a live total
 - Shop page at `/shop` with category filter and shopping cart
-- Product data served from `/api/pet_food`
+- Static product catalog from `database/data.js`, no API calls
 - Mobile and desktop navigation
 
 ## Tech stack

@@ -1,35 +1,24 @@
-import React, { useEffect, useState } from 'react';
-import { Box, Flex, Text, Select, Spinner } from "@chakra-ui/react";
+import React, { useState } from 'react';
+import { Box, Flex, Text, Select } from "@chakra-ui/react";
 import Card from '@components/shop/Card';
 import ShoppingCarIcon from '@icons/ShoppingCarIcon';
 import { nanoid } from 'nanoid';
 import Btn from '@components/Btn'
 import ShoppingCart from '@components/shop/ShoppingCart';
+import products from '../../database/data';
+
+const petFood = Object.values(products)
+const categories = ['beef', 'fish', 'food', 'rewards']
 
 
 export default function Shop() {
 
-    const URL = '/api/pet_food'
-
     const [data, setData] = useState({
-        loading: true,
-        error: null,
-        petFood: [],
-        categories: [],
         sortingData: "",
         productsInTheCart: [],
     })
 
     const [isOpen, setOpen] = useState(false)
-
-    useEffect(() => {
-        window.fetch(URL)
-            .then(response => response.json())
-            .then(product => setData(current => ({
-                ...current, loading: false, petFood: product.data, categories: product.categories,
-            })))
-            .catch(error => setData(current => ({ ...current, loading: false, error })))
-    }, []);
 
     function handleChange(e) {
         setData({ ...data, sortingData: e.target.value })
@@ -43,21 +32,7 @@ export default function Shop() {
         }
     }
 
-    if (data.loading) {
-        return (
-            <Flex py="200px" w="full" justifyContent="center" alignItems="center">
-                <Spinner
-                    thickness="4px"
-                    speed="0.65s"
-                    emptyColor="gray.200"
-                    color="#ed6436"
-                    size="xl"
-                />
-            </Flex>
-        )
-    };
-
-    const filteredData = data.petFood.filter(e => data.sortingData !== "" ? e.categorie === data.sortingData : e);
+    const filteredData = petFood.filter(e => data.sortingData !== "" ? e.categorie === data.sortingData : e);
 
     return (
         <Flex
@@ -88,7 +63,7 @@ export default function Shop() {
                         }}
                     >
                         {
-                            data.categories.map(e => <Text as="option" key={nanoid()} textTransform="capitalize" value={e}>Sort by {e}</Text>)
+                            categories.map(e => <Text as="option" key={nanoid()} textTransform="capitalize" value={e}>Sort by {e}</Text>)
                         }
                     </Select>
                 </Box>
