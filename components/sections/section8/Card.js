@@ -1,7 +1,5 @@
 import React, { useState } from 'react';
-import { Box, Flex, Heading, Text } from '@chakra-ui/layout';
-import { Select } from '@chakra-ui/select';
-import { Slider, SliderFilledTrack, SliderThumb, SliderTrack } from '@chakra-ui/slider';
+import { Box, Flex, Heading, Text, Select, Slider, SliderFilledTrack, SliderThumb, SliderTrack } from "@chakra-ui/react";
 
 function Card() {
 
@@ -54,7 +52,7 @@ function Card() {
                 </Box>
             </Flex>
             <Text as="span" textTransform="uppercase" my="16px" fontSize="14px" >number of days</Text>
-            <Slider id="counterDays" max={10} aria-label="slider-ex-4" defaultValue={1} onChange={(e) => setDays(e)} >
+            <Slider id="counterDays" max={10} aria-label="slider-ex-4" py="18px" defaultValue={1} onChange={(e) => setDays(e)} >
                 <SliderTrack bg="#ED6436" h="10px" borderRadius="10px">
                     <SliderFilledTrack bg="#ED6436" />
                 </SliderTrack>

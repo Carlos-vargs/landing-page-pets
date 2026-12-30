@@ -31,7 +31,7 @@ Responsive landing page for a pet boarding business, with a small pet food shop 
 
 ## Tech stack
 
-Next.js 11 · React 17 · Chakra UI · Framer Motion · AOS · Animate.css
+Next.js 16 · React 19 · Chakra UI 2 · Framer Motion 12 · AOS · Animate.css
 
 ## Project structure
 
@@ -44,6 +44,7 @@ Next.js 11 · React 17 · Chakra UI · Framer Motion · AOS · Animate.css
 │   ├── sections/          # One folder per landing page section (1–8)
 │   ├── shop/              # Product card, cart and rating
 │   ├── social_networks/   # Social links
+│   ├── Stack.js            # Vertical stack with margin spacing
 │   └── useNearViewport.js # Lazy loading for SVG and CSS backgrounds
 ├── database/              # Static product data
 ├── pages/
@@ -57,19 +58,14 @@ Next.js 11 · React 17 · Chakra UI · Framer Motion · AOS · Animate.css
 
 ## Getting started
 
-> Next.js 11 does not build on Node 18 or newer. Use Node 16.
+Requires Node.js 24 or newer (`.nvmrc` pins 26) and Yarn 1.
 
 ```bash
 yarn install
 yarn dev        # http://localhost:3000
 yarn build
 yarn start
-```
-
-Without switching your Node version:
-
-```bash
-npx -p node@16 node node_modules/next/dist/bin/next dev
+yarn lint
 ```
 
 ## Image loading

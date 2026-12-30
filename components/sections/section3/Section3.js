@@ -3,7 +3,7 @@ import BallIcon from '@icons/BallIcon';
 import BrushIcon from '@icons/BrushIcon';
 import Bone2Icon from '@icons/Bone2Icon';
 import ContainerButtons from './ContainerButtons';
-import { Flex, Heading, Text } from '@chakra-ui/layout';
+import { Flex, Heading, Text } from "@chakra-ui/react";
 import ContainerIconServices from './ContainerIconServies';
 import CloudRightImage4 from '@components/clouds/CloudRightImage4';
 import dogImage from '../../../resources/images/dog-swimming.webp'
@@ -46,7 +46,6 @@ function Section3() {
             w="full"
             pt="80px"
             direction={['column', 'column', 'column', 'row', 'row']}
-            justifyContent="space-between"
             className="scroll-mt"
             justifyContent={['center', 'center', 'center', 'space-between', 'space-between',]}
             alignItems={['center', 'center', 'center', 'flex-start', 'flex-start',]}

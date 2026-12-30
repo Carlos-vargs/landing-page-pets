@@ -1,4 +1,4 @@
-import { Box, Center, Flex, Text } from '@chakra-ui/layout';
+import { Box, Center, Flex, Text } from "@chakra-ui/react";
 import QuoteRightIcon from '@icons/QuoteRightIcon';
 import React from 'react';
 
@@ -28,7 +28,7 @@ function ReviewContainer() {
                     <QuoteRightIcon />
                 </Box>
                 We love bring Lexi to Kasams house! The
-                staff is always so friendly and it's so
+                staff is always so friendly and it&apos;s so
                 convenient for our busy schedules!
             </Flex>
             <Flex

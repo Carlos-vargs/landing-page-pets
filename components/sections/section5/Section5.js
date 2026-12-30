@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex } from '@chakra-ui/layout';
+import { Flex } from "@chakra-ui/react";
 import CloudLeftImage1 from '@components/clouds/CloudLeftImage1';
 import ReviewContainer from './ReviewContainer';
 import lexi from '../../../resources/images/lexi-dog.webp';

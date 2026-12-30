@@ -1,8 +1,7 @@
 import React from 'react';
 import Btn from '@components/Btn';
-import { Box, Flex, Heading, Stack, Text } from '@chakra-ui/layout';
-import { Modal, ModalBody, ModalCloseButton, ModalContent, ModalFooter, ModalHeader, ModalOverlay } from '@chakra-ui/modal';
-import { Image } from '@chakra-ui/image';
+import { Box, Flex, Heading, Text, Modal, ModalBody, ModalCloseButton, ModalContent, ModalFooter, ModalHeader, ModalOverlay, Image } from "@chakra-ui/react";
+import Stack from "../Stack";
 import { nanoid } from 'nanoid';
 import Onsale from './OnSale';
 

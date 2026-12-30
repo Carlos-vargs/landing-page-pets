@@ -1,4 +1,5 @@
-import { Box, Flex, Heading, Stack, Text } from '@chakra-ui/layout';
+import { Box, Flex, Heading, Text } from "@chakra-ui/react";
+import Stack from "../../Stack";
 import HouseDogIcon from '@icons/HouseDogIcon';
 import bgImage from '../../../resources/images/image-background.webp';
 import React from 'react';

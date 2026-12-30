@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Image } from '@chakra-ui/image';
-import { Box, Center, Flex, Stack, Text } from '@chakra-ui/layout';
+import { Image, Box, Center, Flex, Text } from "@chakra-ui/react";
+import Stack from "../Stack";
 import MenuIcon from '@icons/MenuIcon';
 import XIcon from '@icons/XIcon';
 import NavHeader from '@components/NavHeader';

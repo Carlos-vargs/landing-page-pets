@@ -1,4 +1,4 @@
-import { Flex, Link, Box } from '@chakra-ui/layout';
+import { Flex, Link, Box } from "@chakra-ui/react";
 import React, { Fragment } from 'react';
 
 export default function ContainerSocialNetworks({ data, mtSize, gap, revert }) {

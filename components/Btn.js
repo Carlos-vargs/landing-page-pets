@@ -1,6 +1,5 @@
 import React, { Fragment } from 'react';
-import { Flex } from '@chakra-ui/layout';
-import { Button } from '@chakra-ui/button';
+import { Flex, Button } from "@chakra-ui/react";
 
 export default function Btn({
     p,

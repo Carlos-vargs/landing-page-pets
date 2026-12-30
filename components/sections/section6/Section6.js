@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Heading, Text } from '@chakra-ui/layout';
+import { Flex, Heading, Text } from "@chakra-ui/react";
 import Btn from '@components/Btn';
 import { nanoid } from 'nanoid';
 import ContainerPricing from './ContainerPricing';

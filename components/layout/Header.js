@@ -1,5 +1,4 @@
-import { Center, Flex } from '@chakra-ui/layout';
-import { Image } from "@chakra-ui/react"
+import { Center, Flex, Image } from "@chakra-ui/react";
 import { nanoid } from 'nanoid';
 import logo from "../../resources/images/kasam-house-logo-h.webp"
 import ContainerNavHeader from './ContainerNavHeader';

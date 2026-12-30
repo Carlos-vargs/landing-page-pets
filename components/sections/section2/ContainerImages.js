@@ -1,6 +1,5 @@
 import React from 'react';
-import { Image } from '@chakra-ui/image';
-import { Flex } from '@chakra-ui/layout';
+import { Image, Flex } from "@chakra-ui/react";
 import CloudLeftImage1 from '@components/clouds/CloudLeftImage1';
 import branch from '../../../resources/images/branch.webp'
 import foodForDog from '../../../resources/images/dog-food.webp'

@@ -1,5 +1,5 @@
-import { Image } from '@chakra-ui/image';
-import { Box, Flex, Heading, Stack, Text } from '@chakra-ui/layout';
+import { Image, Box, Flex, Heading, Text } from "@chakra-ui/react";
+import Stack from "../Stack";
 import Btn from '@components/Btn';
 import React from 'react';
 import Onsale from './OnSale';

@@ -1,4 +1,4 @@
-import { Flex, Text } from '@chakra-ui/layout';
+import { Flex, Text } from "@chakra-ui/react";
 import ArrowRightIcon from '@icons/ArrowRightIcon';
 import React from 'react';
 

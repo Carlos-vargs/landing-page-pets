@@ -1,5 +1,6 @@
 import React from 'react';
-import { Box, Flex, Heading, Stack, Text } from '@chakra-ui/layout';
+import { Box, Flex, Heading, Text } from "@chakra-ui/react";
+import Stack from "../../Stack";
 import HouseDogIcon from '@icons/HouseDogIcon';
 
 function CardService({ data }) {

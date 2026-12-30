@@ -1,13 +1,12 @@
 import React from 'react';
-import { Box, Flex, Heading, Stack } from '@chakra-ui/layout';
+import { Box, Flex, Heading, Image, Input } from "@chakra-ui/react";
+import Stack from "../Stack";
 import logo from '../../resources/images/kasam-house-logo-v.webp'
-import { Image } from '@chakra-ui/image';
 import Facebook from '@components/social_networks/Facebook';
 import Instagram from '@components/social_networks/Instagram';
 import Github from '@components/social_networks/Github';
 import Twitter from '@components/social_networks/Twitter';
 import ContainerSocialNetworks from '@components/social_networks/ContainerSocialNetworks';
-import { Input } from '@chakra-ui/input';
 import Btn from '@components/Btn';
 import { nanoid } from 'nanoid';
 

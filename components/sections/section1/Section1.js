@@ -1,4 +1,4 @@
-import { Box, Flex, Heading, Text } from '@chakra-ui/layout';
+import { Box, Flex, Heading, Text } from "@chakra-ui/react";
 import React from 'react';
 import CloudRightImage2 from '@components/clouds/CloudRightImage2'
 import BoneIcon from '@icons/BoneIcon';

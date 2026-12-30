@@ -1,4 +1,4 @@
-import { Center } from '@chakra-ui/layout';
+import { Center } from "@chakra-ui/react";
 import Btn from '@components/Btn';
 import PhoneIcon from '@icons/PhoneIcon';
 import NavHeader from '@components/NavHeader';

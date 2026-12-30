@@ -1,4 +1,4 @@
-import { Flex } from '@chakra-ui/layout';
+import { Flex } from "@chakra-ui/react";
 import StarIcon from '@icons/StarIcon';
 import { nanoid } from 'nanoid';
 import React from 'react';

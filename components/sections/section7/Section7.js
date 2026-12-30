@@ -1,5 +1,5 @@
 import React from 'react';
-import { Box, Flex, Heading, Text } from '@chakra-ui/layout';
+import { Box, Flex, Heading, Text } from "@chakra-ui/react";
 import CloudRightImage2 from '@components/clouds/CloudRightImage2'
 import BoneIcon from '@icons/BoneIcon';
 import bgImage from '../../../resources/images/image-background-h.webp'
@@ -80,7 +80,6 @@ bring something that smells like home.`
                     </Flex>
                     <Text as="strong"
                         color="white"
-                        fontSize="20px"
                         top={['43%', '43%', '43%', '39%', '39%']}
                         left="14%"
                         transform="rotate(-6deg)"

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Text } from '@chakra-ui/layout';
+import { Flex, Text } from "@chakra-ui/react";
 
 function ContainerIconServices({ data }) {
     return (

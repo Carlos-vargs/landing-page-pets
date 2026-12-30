@@ -1,4 +1,4 @@
-import { Divider, Flex, Text } from '@chakra-ui/layout';
+import { Divider, Flex, Text } from "@chakra-ui/react";
 import React from 'react';
 
 function Services({ data }) {

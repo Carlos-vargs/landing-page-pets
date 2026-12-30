@@ -1,7 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Box, Flex, Text } from '@chakra-ui/layout';
-import { Select } from '@chakra-ui/select';
-import { Spinner } from '@chakra-ui/spinner';
+import { Box, Flex, Text, Select, Spinner } from "@chakra-ui/react";
 import Card from '@components/shop/Card';
 import ShoppingCarIcon from '@icons/ShoppingCarIcon';
 import { nanoid } from 'nanoid';
@@ -9,12 +7,12 @@ import Btn from '@components/Btn'
 import ShoppingCart from '@components/shop/ShoppingCart';
 
 
-export default function shop() {
+export default function Shop() {
 
     const URL = '/api/pet_food'
 
     const [data, setData] = useState({
-        loading: false,
+        loading: true,
         error: null,
         petFood: [],
         categories: [],
@@ -25,30 +23,13 @@ export default function shop() {
     const [isOpen, setOpen] = useState(false)
 
     useEffect(() => {
-        fetchPetFood()
+        window.fetch(URL)
+            .then(response => response.json())
+            .then(product => setData(current => ({
+                ...current, loading: false, petFood: product.data, categories: product.categories,
+            })))
+            .catch(error => setData(current => ({ ...current, loading: false, error })))
     }, []);
-
-    async function fetchPetFood() {
-
-        setData({ ...data, loading: true })
-
-        try {
-
-            const response = await window.fetch(URL)
-            const product = await response.json()
-
-            setData({
-                ...data, loading: false, petFood: product.data, categories: product.categories,
-            })
-
-        } catch (error) {
-            setData({
-                loading: false,
-                error: error,
-            })
-        }
-
-    }
 
     function handleChange(e) {
         setData({ ...data, sortingData: e.target.value })

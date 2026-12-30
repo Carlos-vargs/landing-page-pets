@@ -1,7 +1,7 @@
 import React from 'react';
 import Btn from '@components/Btn';
 import ContainerImages from './ContainerImages';
-import { Flex, Heading, Text } from '@chakra-ui/layout';
+import { Flex, Heading, Text } from "@chakra-ui/react";
 
 function Section2() {
 
